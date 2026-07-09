@@ -14,8 +14,7 @@ echo "[+] Installing tldr from crates.io."
 cargo install tealdeer
 
 echo "[+] Creating and updating tldr cache."
-timeout_msg="[#] WARN: tldr update is taking too long. Skipping..."
-timeout --kill-after 30s 10s tldr --update || echo $timeout_msg
+tldr --update
 
 echo "[+] Installation complete!"
 exit 1
